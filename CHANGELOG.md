@@ -2,6 +2,12 @@
 
 La plus récente en haut.
 
+## 0.72 (20 décembre 2026)
+- Couleur au choix partout (liste + Custom avec la palette macOS)
+- Targets : couleur, trait plein ou pointillé, opacité, remplissage de la tolérance et tolérance réglés pour chaque preset, dans la bulle de sa pastille
+- Virtual EQ : la target suit le style de son preset
+- Cadres du Transfert aux coins plus ronds et nets
+
 ## 0.71 (20 décembre 2026)
 - Historique des versions : notes dans la fenêtre de mise à jour, avec un lien vers l'historique complet ; bouton Version History quand l'app est à jour
 
