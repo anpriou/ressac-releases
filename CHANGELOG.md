@@ -2,6 +2,11 @@
 
 La plus récente en haut.
 
+## 0.73 (24 décembre 2026)
+- Target as weighting curve et Reverse : toutes les captures affichées suivent le switch tout de suite (Transfert et Virtual EQ)
+- Inspecteur : le panneau de devant y reste tant que la souris n entre pas dans l autre
+- Configs : sauvegarde et rappel des réglages en grille (gains, mutes, 48V, volumes compris), remplace les Setups
+
 ## 0.72 (20 décembre 2026)
 - Couleur au choix partout (liste + Custom avec la palette macOS)
 - Targets : couleur, trait plein ou pointillé, opacité, remplissage de la tolérance et tolérance réglés pour chaque preset, dans la bulle de sa pastille
